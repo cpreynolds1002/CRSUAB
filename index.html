@@ -83,6 +83,7 @@ section h2{font-size:clamp(2.2rem,6vw,3.6rem);margin-bottom:28px}
 .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
 .person{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--navy);padding:22px;border-radius:4px}
 .person .photo{width:84px;height:84px;border-radius:50%;background:var(--line);display:grid;place-items:center;font-family:"Archivo",sans-serif;font-weight:900;font-size:1.6rem;color:var(--muted);margin-bottom:16px}
+.person img.photo{object-fit:cover;display:block}
 .person h3{font-size:1.3rem;margin-bottom:2px}
 .person p{margin:0;color:var(--muted)}
 
@@ -171,10 +172,10 @@ footer .fine{max-width:42em;color:#98a5c2;font-size:.85rem;margin-top:16px;width
     <div class="wrap">
       <h2>Officers</h2>
       <div class="team">
-        <div class="person"><div class="photo" aria-hidden="true">Photo (efom)</div><h3>Audry Talton</h3><p>Chair</p></div>
-        <div class="person"><div class="photo" aria-hidden="true">?</div><h3>Cooper Reynolds</h3><p>Co-Chair</p></div>
-        <div class="person"><div class="photo" aria-hidden="true">?</div><h3>Ian</h3><p>Treasurer</p></div>
-        <div class="person"><div class="photo" aria-hidden="true">?</div><h3>Jessica</h3><p>Secretary</p></div>
+        <div class="person"><img class="photo" src="images/audry.jpg" alt="Audry Talton, Chair"><h3>Audry Talton</h3><p>Chair</p></div>
+        <div class="person"><img class="photo" src="images/cooper.jpg" alt="Cooper Reynolds, Co-Chair"><h3>Cooper Reynolds</h3><p>Co-Chair</p></div>
+        <div class="person"><img class="photo" src="images/jessica.jpg" alt="Jessica, Treasurer"><h3>Jessica</h3><p>Treasurer</p></div>
+        <div class="person"><img class="photo" src="images/ian.jpg" alt="Ian, Secretary"><h3>Ian</h3><p>Secretary</p></div>
       </div>
     </div>
   </section>
